@@ -4,4 +4,5 @@ def even_odd(n):
             print("even")
          else:
              print("odd")
-         even_odd(30)
+         even_odd(40)
+        
